@@ -31,7 +31,6 @@ ParkEase is designed to simplify the development of parking solutions by providi
 ## ⭐ Why ParkEase?
 This project supports building scalable and secure parking applications with:
 - ✅ **Configuration Harmony**: Centralized project setup with `package.json` and environment configs.
-- 🎨 **Modern UI**: Built using React + Tailwind CSS + Vite for a responsive experience.
 - 🔐 **Secure Access**: JWT-based authentication and role-based authorization.
 - 🗂️ **Well-Organized Backend**: Clean structure with models, routes, controllers, and middleware.
 - 🧪 **Automated Testing Support**: Ready to run test suites using npm commands.
