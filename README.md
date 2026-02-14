@@ -40,13 +40,6 @@ This project supports building scalable and secure parking applications with:
 ---
 
 ## 🧰 Tech Stack
-
-### Frontend
-- React
-- Vite
-- Tailwind CSS
-- Axios
-
 ### Backend
 - Node.js
 - Express.js
@@ -92,16 +85,7 @@ JWT_SECRET=your_jwt_secret_key
 
 ### Folder :
 ```bash
-parkEase/
-│── client/                        # Frontend (React + Vite)
-│   ├── public/
-│   ├── src/
-│   │   ├── assets/
-│   │   ├── components/
-│   │   ├── pages/
-│   │   ├── App.jsx
-│   │   └── main.jsx
-│   └── package.json
+parkEase
 │
 │── server/                        # Backend (Node + Express)
 │   ├── config/
